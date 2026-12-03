@@ -6,6 +6,7 @@ import Fall2022 from './semesters/Fall2022.vue'
 import Fall2023 from './semesters/Fall2023.vue'
 import Fall2024 from './semesters/Fall2024.vue'
 import Fall2025 from './semesters/Fall2025.vue'
+import Fall2026 from './semesters/Fall2026.vue'
 
 const route = useRoute()
 
@@ -24,6 +25,7 @@ onMounted(() => {
     <Fall2023 v-else-if="semester === 'fall2023'" :team="team" />
     <Fall2024 v-else-if="semester === 'fall2024'" :team="team" />
     <Fall2025 v-else-if="semester === 'fall2025'" :team="team" />
+    <Fall2026 v-else-if="semester === 'fall2026'" :team="team" />
     <p v-else class="error-message">Invalid Semester!</p>
   </div>
 </template>

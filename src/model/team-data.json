@@ -577,6 +577,144 @@
           ]
         }
       ]
+    },
+    {
+      "semester": "fall2026",
+      "display": "Fall 2026",
+      "teams": [
+        {
+          "team": "5-musketeers",
+          "display": "5 Musketeers",
+          "members": [
+            { "name": "John Blandford" },
+            { "name": "Derek Homel" },
+            { "name": "Spencer Horowitz" },
+            { "name": "Nicholas Obando" },
+            { "name": "Ronan Sheehan" },
+            { "name": "Hunter Pageau" },
+            { "name": "Evan Alves" }
+          ]
+        },
+        {
+          "team": "7-level-studios",
+          "display": "7 Level Studios",
+          "members": [
+            { "name": "Tammy Pham" },
+            { "name": "Parker Adam Bruso" },
+            { "name": "Alyssa Marie Amorando" },
+            { "name": "Reyhan Bensadok" },
+            { "name": "Zachary Nedell", "alias": "Zach Nedell" },
+            { "name": "Ryan Davis", "alias": "Mitchell Davis" }
+          ]
+        },
+        {
+          "team": "aggro-range",
+          "display": "Aggro Range",
+          "members": [
+            { "name": "Declan Angle" },
+            { "name": "Aiden Buckley" },
+            { "name": "Sawyer Enchura" },
+            { "name": "Matteo Saponara" },
+            { "name": "Liam Rua" },
+            { "name": "Isaias Barreto" },
+            { "name": "Luke Petrocelli" }
+          ]
+        },
+        {
+          "team": "company-13",
+          "display": "Company 13",
+          "members": [
+            { "name": "Kenneth Pappert" },
+            { "name": "Robert Yawson" },
+            { "name": "William Merwin" },
+            { "name": "Michael Marino" },
+            { "name": "Lucas Deutsch" }
+          ]
+        },
+        {
+          "team": "descent",
+          "display": "Descent",
+          "members": [
+            { "name": "Jesika Dragoj" },
+            { "name": "Emmy Medici", "alias": "Emerson Medici" },
+            { "name": "Santiago Mora-Parmalee" },
+            { "name": "Patrick Wood" },
+            { "name": "Rich Zheng" },
+            { "name": "Nicky Desai" },
+            { "name": "MD Fayed Salim" }
+          ]
+        },
+        {
+          "team": "empire",
+          "display": "Empire",
+          "members": [
+            { "name": "Jacob Fowler" },
+            { "name": "Jared Solomon" },
+            { "name": "Michael Murphy" },
+            { "name": "Tyler Brochu" },
+            { "name": "Jaiden Palazzo" },
+            { "name": "Elias Hoxha" }
+          ]
+        },
+        {
+          "team": "ghostbusters",
+          "display": "Ghostbusters",
+          "members": [
+            { "name": "Casey Clausen" },
+            { "name": "Danielle Healy" },
+            { "name": "Raffaele Valentino" },
+            { "name": "Tiffany Miller" },
+            { "name": "Anne McCullagh", "alias": "Annie McCullagh" }
+          ]
+        },
+        {
+          "team": "jaama",
+          "display": "JAAMA",
+          "members": [
+            { "name": "Andrew Adamo" },
+            { "name": "Jack Albano" },
+            { "name": "Adhira Arun" },
+            { "name": "Alexander Montesano" },
+            { "name": "Michael Thigpen" },
+            { "name": "Gwen Bradshaw" }
+          ]
+        },
+        {
+          "team": "new-matrix",
+          "display": "New Matrix",
+          "members": [
+            { "name": "Daniel Rodriguez" },
+            { "name": "Jack Wickenheisser" },
+            { "name": "Alex McCammon" },
+            { "name": "Flavio Di Palma" },
+            { "name": "Slater Von Stetten" }
+          ]
+        },
+        {
+          "team": "noble",
+          "display": "Noble",
+          "members": [
+            { "name": "Owen Cottingham" },
+            { "name": "Hayden Kwon" },
+            { "name": "Michael Perrotta" },
+            { "name": "Jeffrey Savage" },
+            { "name": "Lucas Supey" },
+            { "name": "Andrew Ozimek" }
+          ]
+        },
+        {
+          "team": "sleeping-hollow",
+          "display": "Sleeping Hollow",
+          "members": [
+            { "name": "Lauren Lynch" },
+            { "name": "Roberto Pollicino" },
+            { "name": "Griffin Labitt" },
+            { "name": "Hernest Koroli" },
+            { "name": "Abner Garza" },
+            { "name": "Diya Patel" }
+          ]
+        }
+      ]
     }
   ]
 }

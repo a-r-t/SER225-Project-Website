@@ -20,8 +20,30 @@ jobs:
         ln -s index.html 404.html
         git config --global user.email "CI@example.com"
         git config --global user.name "CI"
-        git init
-        git add -A
-        git commit -m 'deploy'
-        git push -f https://a-r-t:${{ secrets.GITHUB_TOKEN }}@github.com/a-r-t/SER225-Project-Website.git master:gh-pages
+        git init -b deploy
+        REMOTE="https://a-r-t:${{ secrets.GITHUB_TOKEN }}@github.com/a-r-t/SER225-Project-Website.git"
+
+        # GitHub rejects any single push over 2 GB, so push the site in parts:
+        # first everything except the videos, then the videos in ~900 MB batches.
+        git add -A -- . ':!*.mp4'
+        git commit -q -m 'deploy'
+        git push -f "$REMOTE" deploy:gh-pages
+
+        batch=1
+        size=0
+        while IFS= read -r -d '' f; do
+          git add -- "$f"
+          size=$((size + $(stat -c%s "$f")))
+          if [ "$size" -gt 900000000 ]; then
+            git commit -q -m "deploy videos (part $batch)"
+            git push "$REMOTE" deploy:gh-pages
+            batch=$((batch + 1))
+            size=0
+          fi
+        done < <(find . -name '*.mp4' -not -path './.git/*' -print0)
+
+        if ! git diff --cached --quiet; then
+          git commit -q -m "deploy videos (part $batch)"
+          git push "$REMOTE" deploy:gh-pages
+        fi
       shell: bash
